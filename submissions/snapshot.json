@@ -3,16 +3,16 @@
   "content_id": "dsa-six-patterns",
   "content_version": "1.0.0",
   "course_commit": "9ffbbd0d905c1f84886d9190764e0ebee9c31695",
-  "generated_at": "2026-12-16T10:07:27Z",
+  "generated_at": "2026-12-16T10:11:44Z",
   "installation_id": "c8b10469-768e-44a9-ba00-a0c91d75446c",
   "integrity_flags": [],
-  "log_head_hash": "5ce8f9bc47b798102918c48e7f30a7cb43fe7b67e3af1337f847824ea1c6372f",
-  "log_head_seq": 74,
-  "previous_commit": "81ff848ace2b268f6f4a8974aed70f54d6cbcaeb",
-  "previous_snapshot_hash": "e7ff49884a71f6c6bae4c518b6ceb47b8052a04cc7ce92232c40083e070a0b11",
+  "log_head_hash": "0244ff36244ca31f33a5294fd3b4dcbe70f43afebf8049cde9040edee7ed5a61",
+  "log_head_seq": 76,
+  "previous_commit": "b7ae2a7709440619c3f0fe613ef6a039980c08a3",
+  "previous_snapshot_hash": "91aaacf648c6bd37e90d43f07346462b774f6aa94bb8c315fa24574194f6c409",
   "sealed_count": 0,
   "sealed_head_sha256": null,
-  "snapshot_id": "120b7a9d-1705-4ce1-a5d2-3ba7a15e2933",
+  "snapshot_id": "c5e9cf10-6222-4ddf-ad94-2785efb2e729",
   "snapshot_schema_version": "1.0",
   "summary": {
     "achievements": [
@@ -399,7 +399,7 @@
           },
           {
             "activity_id": "m4-first-bad",
-            "attempts": 1,
+            "attempts": 2,
             "best_score": {
               "max": 3,
               "score": 3
@@ -453,12 +453,15 @@
           },
           {
             "activity_id": "m4-search-insert",
-            "attempts": 0,
-            "best_score": null,
-            "passed": false
+            "attempts": 1,
+            "best_score": {
+              "max": 3,
+              "score": 3
+            },
+            "passed": true
           }
         ],
-        "activities_passed": 7,
+        "activities_passed": 8,
         "activities_total": 11,
         "best_assessment": null,
         "module_id": "m4-binary-search"
@@ -678,7 +681,7 @@
         "module_id": "m6-revision-lab"
       }
     ],
-    "xp_total": 291
+    "xp_total": 300
   },
   "work_files": [
     "work/m1-big-o-hashing/m1-contains-duplicate.py",
@@ -696,6 +699,7 @@
     "work/m3-stack-queue/m3-valid-parentheses.py",
     "work/m4-binary-search/m4-binary-search.py",
     "work/m4-binary-search/m4-first-bad.py",
-    "work/m4-binary-search/m4-fix-binary-search.py"
+    "work/m4-binary-search/m4-fix-binary-search.py",
+    "work/m4-binary-search/m4-search-insert.py"
   ]
 }
